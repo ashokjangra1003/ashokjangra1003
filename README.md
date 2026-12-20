@@ -1,4 +1,4 @@
-![A Go gopher at the keyboard, a retro terminal, and the Bangkok skyline along the Chao Phraya River](./profile-banner.png)
+![A Go gopher at the keyboard, a retro terminal, and the Bangkok skyline along the Chao Phraya River](./profile-bannerr.png)
 
 # Hi, I’m Ashok Kumar
 
